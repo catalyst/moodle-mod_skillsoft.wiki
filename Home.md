@@ -1,3 +1,5 @@
+**This is a copy of the wiki from the old googlecode version of this plugin - it may be out of date.**
+
 **[Installation](Installation.md)**
 
 **[Configuration](configuration.md)**
